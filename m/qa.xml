@@ -7,6 +7,197 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.12 (3396) QA</title>
+      <pubDate>Tue, 01 Dec 2026 14:23:10 +0100</pubDate>
+      <sparkle:version>3396</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.12 (Build 3396)</h2>
+<p>Variator 0.4.1.12 for the team: canvas edits show at once, Target Market translation keeps your hook and erases the old one, subtitles follow the market, Batch matches the single editor, and Create finishes sooner.</p>
+<h3>Create always starts, or says why it can&#x27;t.</h3>
+<p>Pressing Create no longer sometimes does nothing. If a render cannot start, the app now says what is missing.</p>
+<h3>A new video starts clean.</h3>
+<p>Importing a new video no longer carries the previous video&#x27;s roll (crop, look) or its «Colour and Crop are both…» message.</p>
+<h3>Roll no longer asks you to analyze again.</h3>
+<p>Roll Variations no longer shows «Analysis unavailable: analyze again» over a darkened preview; the analysis of the video stays valid while you edit.</p>
+<h3>Progress names the step in plain words.</h3>
+<p>The progress card and the status line now show the same readable step, instead of internal lines like «variation-intent: …».</p>
+<h3>A look with a font you do not have no longer freezes the app.</h3>
+<p>Picking a look or preset that names a font that is not installed (for example Lato or Raleway) no longer hangs the app.</p>
+<h3>Canvas edits show at once.</h3>
+<p>Moving a plate or a collage card, or changing the look or the crop, now updates the preview right away instead of after 1 to 4 seconds.</p>
+<h3>Hook words appear while you type.</h3>
+<p>The preview shows the new hook words as you type them, without the earlier delay.</p>
+<h3>The inspector stays where you are.</h3>
+<p>Clicking a setting in the right panel no longer makes the whole panel jump, so you do not have to scroll back.</p>
+<h3>The recipe card lists only what it applied.</h3>
+<p>After Apply Recipe the card no longer says Warm, Crop or Cross Dissolve when those settings are off.</p>
+<h3>Roll changes more than colour after a recipe.</h3>
+<p>After Apply Recipe, Roll Variations can change the crop and the other unlocked settings again; only your Locks keep a setting.</p>
+<h3>Cut transitions you choose reach the video.</h3>
+<p>A crossfade or another cut transition chosen in the editor is now in the exported video.</p>
+<h3>The Standard UGC recipe keeps its pitch.</h3>
+<p>Applying the Standard UGC recipe no longer adds +2 % pitch.</p>
+<h3>A typed Length stays with its video.</h3>
+<p>A Length you typed for one video no longer lands on the next video when you switch.</p>
+<h3>Phone clips with a changing frame rate preview like they export.</h3>
+<p>The preview now shows such clips on the same frames as the export.</p>
+<h3>No made-up hook text.</h3>
+<p>Lift hook over collage no longer puts an invented English hook (like «WAIT FOR THE RESULT») on a video that has no hook text.</p>
+<h3>Shuffle picks new pictures that fit the video.</h3>
+<p>The hook collage now reads what the video is about, and Shuffle really changes the pictures, also the ones in front.</p>
+<h3>The collage keeps your choices.</h3>
+<p>Shuffle and Roll no longer move the hook or bring it back after you removed it, keep the placement you set, and Delete on the collage works.</p>
+<h3>A plate-less look draws no plate.</h3>
+<p>Replace with a look such as Minimal Caption no longer draws a white cover plate.</p>
+<h3>The hook plate no longer covers other things.</h3>
+<p>The Replace plate no longer covers most of the hook collage, and it no longer sits on top of the speech subtitles.</p>
+<h3>Keep shows the burned hook for as long as it stays.</h3>
+<p>With Keep, the «Hook» bar on the timeline now covers the whole time the burned text stays, not a fixed 0 to 3.5 seconds.</p>
+<h3>Editing hook words keeps the hook where you put it.</h3>
+<p>Adding a word or a «!» no longer starts a new text analysis that moves the hook, and the editor stays usable while the old hook is erased.</p>
+<h3>Arabic hooks are read correctly, emoji included.</h3>
+<p>The hook read from an Arabic video keeps its words and its emoji, and an emoji is no longer read as a letter.</p>
+<h3>The Narrative recipe in Group mode gives a new hook.</h3>
+<p>In Group mode the Narrative recipe now writes new hook words instead of keeping the old ones.</p>
+<h3>All hook looks can be picked.</h3>
+<p>«More looks» now offers every look, including YOPE Lime Plate.</p>
+<h3>Hook line breaks are kept.</h3>
+<p>The line breaks you write in a hook stay through the final fit of the plate.</p>
+<h3>The app checks the text engine before it needs it.</h3>
+<p>At launch the app checks which text engine is installed, signed in and answering, so Generate no longer fails with «Claude Code was not found».</p>
+<h3>Target Market is open in this build.</h3>
+<p>Translating the hook and the captions to a Target Market is now available in the regular build.</p>
+<h3>A free Gemini key can translate when Claude and Codex cannot.</h3>
+<p>With your own free Gemini key, translation falls back to it after Claude and Codex.</p>
+<h3>Choosing a market keeps your hook action.</h3>
+<p>Picking a Target Market no longer changes what you chose for the hook (Keep, Replace or Remove).</p>
+<h3>The old hook is erased under the translated one.</h3>
+<p>With a Target Market, the original burned hook no longer shows again in the preview or stays under the new words in the export.</p>
+<h3>The language you pick is the language you get.</h3>
+<p>Picking Spanish now sends Spanish, and a missing translation part now says what to install instead of a raw command error.</p>
+<h3>Translation starts sooner and long videos finish.</h3>
+<p>A short hook no longer waits half a minute on «Measuring captions», and long videos with many subtitles no longer hang during translation.</p>
+<h3>A failed translation line clears when you change the market.</h3>
+<p>After a failed translation, «Translation failed …» no longer stays on screen after you pick another Target Market or Auto.</p>
+<h3>Translating again starts from your own hook words.</h3>
+<p>A second translation, also after a market switch or a reopened project, translates the words you wrote instead of the translated ones, and each video keeps only its own translations.</p>
+<h3>Japanese and Thai warn before they can fail.</h3>
+<p>When no cloud or Apple translator is available, Japanese and Thai now warn before the run instead of failing in it.</p>
+<h3>Brand names and logos stay as they are.</h3>
+<p>After a translation the YOPE logo is no longer drawn twice, and kept words no longer turn into «??».</p>
+<h3>A dubbed voice plays in sync in the preview.</h3>
+<p>After dubbing, playing the preview keeps the new voice in time with the video.</p>
+<h3>Speech subtitles follow the Target Market.</h3>
+<p>«Subtitles from speech» now shows the market&#x27;s language on the video and in the .srt file.</p>
+<h3>Subtitles keep the range you set.</h3>
+<p>Subtitles you stretched over the timeline keep that range after hook and translation changes, and the export shows the same range as the preview.</p>
+<h3>Subtitle lines split the same way in preview and export.</h3>
+<p>Each subtitle line now starts, ends and breaks the same way in the preview and the exported video.</p>
+<h3>Japanese, Chinese and Thai captions use a font that has their letters.</h3>
+<p>Caption words in these scripts now use a face that carries every letter, the same in the preview and the export.</p>
+<h3>No dark plate behind subtitles that had none.</h3>
+<p>A translated subtitle no longer gets a dark plate because one frame showed a phone bar.</p>
+<h3>Long videos keep the right caption style.</h3>
+<p>On videos longer than about 80 seconds, the caption style is now read from the right moment.</p>
+<h3>Subtitles in the video&#x27;s own language no longer error.</h3>
+<p>«Subtitles from speech» on an English video with Target Market English no longer ends in a red pipeline error.</p>
+<h3>The last caption is fully replaced.</h3>
+<p>At the end of a translated video the new caption is no longer drawn over a second copy of the old one.</p>
+<h3>Erase Now erases.</h3>
+<p>Erase Now on an erase region now erases instead of analysing again; over a face it warns you and still erases.</p>
+<h3>Erasing the old hook is much faster.</h3>
+<p>The hook erase on a short clip no longer takes minutes.</p>
+<h3>The whole old hook is erased.</h3>
+<p>The old hook&#x27;s top strokes, its emoji row and lines that appear later are now erased too, also on Arabic videos and also with Replace without a plate.</p>
+<h3>The erase-zone editor shows the real picture.</h3>
+<p>The erase-zone editor no longer covers the burned text with the app&#x27;s own layers, so you see what will be erased.</p>
+<h3>The erase margin shows what Auto really uses.</h3>
+<p>The erase margin now reads «Auto (N px)» with the margin the erase really uses.</p>
+<h3>A failed measurement no longer shortens the erase quietly.</h3>
+<p>If the app cannot measure how long the burned hook stays, it no longer stops the erase early without telling you.</p>
+<h3>Faces are found again in a reopened project.</h3>
+<p>After reopening a project or a Batch job, faces near the hook are detected again, without blocking the editor.</p>
+<h3>Export works when the preview is ready.</h3>
+<p>Export no longer fails with «State field is invalid: Variator render receipt» while the preview is ready.</p>
+<h3>The export folder holds just your video.</h3>
+<p>One export now writes one video, and the service files no longer show beside it in Downloads.</p>
+<h3>Export messages say what happened.</h3>
+<p>The progress card no longer shows a side note as its headline, and a successful export no longer shows a raw internal warning.</p>
+<h3>A Quick result is named Quick.</h3>
+<p>A Quick result no longer shows a «Localization Summary» card or the name «Studio».</p>
+<h3>Your own fonts are in the export.</h3>
+<p>Custom or downloaded fonts that the preview shows are now used in the exported video too, and a newly installed weight is picked up.</p>
+<h3>HDR videos export correctly.</h3>
+<p>An HDR source no longer exports as a standard video wrongly tagged as HDR.</p>
+<h3>Drag out stays after Edit in Original.</h3>
+<p>The finished video&#x27;s Drag out no longer disappears after Edit in Original or a second Create.</p>
+<h3>Create finishes sooner.</h3>
+<p>Create no longer reads the finished video several times over, so a second Create of the same video takes about half the time.</p>
+<h3>The render cache row fills again.</h3>
+<p>The row under the scrubber shows the cached parts again, waits for the clean picture, and the app records why when it stays grey.</p>
+<h3>The app is smaller.</h3>
+<p>The app no longer carries the same fonts three times.</p>
+<h3>Batch jobs keep their own settings.</h3>
+<p>A Batch job no longer depends on what the single editor shows when the queue runs, and a reopened saved group recipe keeps its words.</p>
+<h3>Each Batch video gets its own hook words.</h3>
+<p>A Batch of several videos no longer gives one video the hook words of another, and Thai hook words no longer fail.</p>
+<h3>Batch Replace matches the single editor.</h3>
+<p>Batch Replace now erases the old hook, draws the plate at the same size as in the single editor, and no longer draws two hook texts.</p>
+<h3>Batch keeps scene timing and subtitle range.</h3>
+<p>A hook banner tied to a scene keeps its times in Batch, and Batch subtitles cover the range you set.</p>
+<h3>Brand logo keeps its size and stays in the frame.</h3>
+<p>A brand logo has one size in the editor, Single and Batch, a corner logo stays inside the frame, the smallest size stays clearly visible, and with Logo: Off no Batch video gets a logo.</p>
+<h3>Hook collage covers the burned text whole.</h3>
+<p>The collage now covers all of the burned hook text or keeps clear of all of it, also on wide 16:9 videos, and says how much it covers when it cannot. When no layout fits, the app no longer stalls while it searches.</p>
+<h3>Every Batch video gets its own scene crop and look.</h3>
+<p>Each video in Batch gets its own crop, zoom and colour per scene, the same way a new video does in the editor.</p>
+<h3>Batch videos land in your export folder.</h3>
+<p>Each finished Batch video goes straight to Downloads or the folder you chose, and Export All makes no extra copies. A re-run or edited video is exported again, every result of a video is placed, and Cancel also stops the automatic export.</p>
+<h3>Drop a folder to add all its videos.</h3>
+<p>Drop one or more folders and every video inside them, subfolders included, goes to Batch. A video dropped on its own and inside a dropped folder is added once, and a very large folder whose scan stopped early is no longer called empty.</p>
+<h3>Each Batch video gets its own collage topic.</h3>
+<p>The hook collage picks its photos from each video&#x27;s own words, also on a video that was not erased, and never from another video&#x27;s words; when no words are read, a notice says so. A topic you chose by hand still wins.</p>
+<h3>Warm is softer and keeps skin natural.</h3>
+<p>The Warm look is half as strong, and the preview and the export now draw it the same way, so skin no longer turns yellow.</p>
+<h3>Tune the look with sliders.</h3>
+<p>Warmth, Saturation, Contrast and Brightness sliders in Look &amp; sound adjust the chosen look for Single and Batch; Reset goes back to the look. A moved slider no longer stops the render, the preview changes at once, and the tuned look stays in Auto, in saved presets and in Batch.</p>
+<h3>Videos with an odd frame clock render again.</h3>
+<p>A video whose frames run at their own steady rate no longer stops the render with a frame-count error, and a clip with held or missing frames keeps its correct frame count.</p>
+<h3>Hook erase clears every line of the old text.</h3>
+<p>Erasing the burned hook now covers the whole text block, so no half lines or specks stay under the new hook. A line the app reads with a one-letter slip or different punctuation is erased with the rest, and a caption word near the hook is not pulled in.</p>
+<h3>Hook collage keeps the face clear.</h3>
+<p>Each video finds its own face over the hook, and the collage cards move or shrink so the face stays clear, in the editor and in Batch. Cards can now move up into the empty top of the frame, and a layout that cannot cover the text never covers the eyes.</p>
+<h3>Multi-line plates sit evenly.</h3>
+<p>Each line of a rounded hook or caption plate now has the same space above and below its text.</p>
+<h3>Cover puts the same hook on a solid plate, without erasing.</h3>
+<p>The Cover button draws the original hook words on a solid plate right over the old text and covers the whole block, also when the original hook had no plate; there is no erase, so it is fast. Replace still erases.</p>
+<h3>Replace covers every line of the old hook.</h3>
+<p>The new hook plate sits on the old text and covers all its lines, in the editor and in Batch, also for Arabic and Thai hooks in Batch; an erase that leaves text is shown in red.</p>
+<h3>Needs attention instead of a failure.</h3>
+<p>A Batch video that finished with a warning stays done and shows a Needs attention badge with the reason. The filter lists only those videos, Select All selects only what the list shows, and the filter turns off when you add a video, start a run or nothing is left to fix.</p>
+<h3>See how long each video took.</h3>
+<p>Each Batch video shows its processing time, also when it was cancelled or failed, and the list shows the batch total and the total of all renders. The times stop ticking when nothing runs.</p>
+<h3>Every Batch video gets its own collage photos.</h3>
+<p>The hook collage picks different photos for each video and finds the topic in more languages.</p>
+<h3>Review fast with Space.</h3>
+<p>Press Space on a finished Batch video to see the original and the result side by side on one timeline; up and down go to the next video, R marks it for the next round and Enter marks it OK. The window plays only the video it shows, holding a key marks one video, and each video appears once in All and Next round, also after a relaunch or Archive.</p>
+<h3>Each variation gets its own collage pictures.</h3>
+<p>Every variation picks its own collage pictures and records their numbers, so the same variation can be made again with the same pictures; the record stays with the video after a retry or re-run, and the video open in the editor keeps its cards as the first variation.</p>
+<h3>Each Batch video keeps its own hook.</h3>
+<p>A Batch video never shows another video&#x27;s hook words, and its old hook is erased unless its own plate covers it. Words you typed for the video open in the editor stay on that video in Batch, also with Cover.</p>
+<h3>Only one hook on screen.</h3>
+<p>When the hook is lifted over the collage and the old text is not erased, the collage covers the old text whole, or the lifted hook sits on it; a plate-less look never leaves dark text.</p>
+<h3>Hook words stay with their video.</h3>
+<p>A recipe opened on another video brings the hook&#x27;s action and style, never the previous video&#x27;s hook words; Copy Preset to Batch does the same.</p>
+<h3>A video whose erase check warns still uses its erased copy.</h3>
+<p>When the check after an erase still reads a few letters, the video is no longer rendered from the original with the old hook under the new one; you get the erased video and the warning. A text block that touches the edge of the frame is no longer reported as not erased.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.12-3396/Variator-0.4.1.12-3396.zip" sparkle:version="3396" sparkle:shortVersionString="0.4.1.12" sparkle:edSignature="nRbvvitcKIuOx+1tHiDjnmP5/yBiPpGNrEMryoTuhAQgjrqorPsnhIjZ0K5GpY1QPWa4Zwe+8l5KGVZpZ9aYCQ==" length="1498714067" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.12 (3357) QA</title>
       <pubDate>Tue, 01 Dec 2026 00:50:00 +0100</pubDate>
       <sparkle:version>3357</sparkle:version>
@@ -809,6 +1000,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: nzesNfTamq6LI2DmAbwikWsGLuvLeMKV7jriVXF4aR7AQffUJwAVXUFKnYh3fyyix0/gWjKJ3uxJiJn3X+YyAQ==
-length: 69267
+edSignature: hL5RnVJpxkUavUe6G1WAdAPuNvg0Psyb8TfBg4aqvDGmgvtbWXkL0YRql4raRZTXy373E+YsNRf7jikJ2xTYAA==
+length: 87491
 -->
