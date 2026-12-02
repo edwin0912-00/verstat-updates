@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.13 (3473) QA</title>
+      <pubDate>Wed, 02 Dec 2026 09:30:29 +0100</pubDate>
+      <sparkle:version>3473</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.13 (Build 3473)</h2>
+<p>Variator 0.4.1.13 (3473, QA): Re-run in Batch renders only what you edited in Single (round 2), and a kept hook keeps its original words in the editor and the export (round 2).</p>
+<h3>Re-run renders only your Single edits.</h3>
+<p>Fix a video in Single, go back to Batch with the Batch tab, press Re-run and Start Batch: the render carries your edit. Videos you only opened keep the group recipe, also after the app finishes reading them; an edit you undo does not count.</p>
+<h3>A re-queued video stays readable.</h3>
+<p>After Re-run the queued row keeps its name and buttons visible in the light appearance, also with the pointer over it.</p>
+<h3>A kept hook keeps its words.</h3>
+<p>With Hook: Keep the hook shows its original words in the editor and in the export, also with a target market; removing the collage leaves no empty plate and keeps a banner you added yourself.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.13-3473/Variator-0.4.1.13-3473.zip" sparkle:version="3473" sparkle:shortVersionString="0.4.1.13" sparkle:edSignature="5OBS7UWnbpO7TKIxXtglQqy2v0KPV9OCssiln6lgFA3C792iRxeW0xP4oj+xxAGTWiK35mQU5QoEBrjqEhtkDQ==" length="1498823112" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.13 (3472) QA</title>
       <pubDate>Wed, 02 Dec 2026 08:17:41 +0100</pubDate>
       <sparkle:version>3472</sparkle:version>
@@ -1227,6 +1246,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: goZQum/bsAC1SEZg3eJuz0dUhiB9C6NJSkRXM5nlL8xfd7TDVVJ53ydsel7shJ7RUGBsne8prxzFS3eGNiFQCw==
-length: 106456
+edSignature: IUKfNRhidDRgp7w8YggSKku8dk3araWZ3xAeSDyYLSHf1YnIkENylzWc+HUM5kD+wSSwguYUNXHxuBD9T9/oAg==
+length: 108197
 -->
