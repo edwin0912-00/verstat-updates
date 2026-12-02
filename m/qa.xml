@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.13 (3465) QA</title>
+      <pubDate>Wed, 02 Dec 2026 02:26:25 +0100</pubDate>
+      <sparkle:version>3465</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.13 (Build 3465)</h2>
+<p>Variator 0.4.1.13 (3465): Keep All works after the translation (also in Quick), Re-run in Batch renders the edit you made in Single, and a re-queued video stays readable.</p>
+<h3>Keep All works after the translation.</h3>
+<p>Press Keep All when the translation is already done: the captions in the list, the preview and the render go back to the original words, also in Quick.</p>
+<h3>Re-run renders your Single edit.</h3>
+<p>Fix a video in Single, go back to Batch with the Batch tab, press Re-run and Start Batch: the new render carries your edit. Videos you only looked at keep the group recipe.</p>
+<h3>A re-queued video stays readable.</h3>
+<p>After Re-run the queued row keeps its name and buttons visible in the light appearance, also with the pointer over it.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.13-3465/Variator-0.4.1.13-3465.zip" sparkle:version="3465" sparkle:shortVersionString="0.4.1.13" sparkle:edSignature="kaWkNVUu7mKeIsr9DHmqstEPyyeFh3uVsYxvbqF4W1jmXmPGMkUBq5AQTElYGxGTuyluA82K/CYN0NbyDnAvCA==" length="1498815336" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.13 (3463) QA</title>
       <pubDate>Wed, 02 Dec 2026 01:47:28 +0100</pubDate>
       <sparkle:version>3463</sparkle:version>
@@ -1125,6 +1144,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: LmpDR5d8YEiCxPhwRItUWven5liwsc5eaUUPLzAZREZDi6cmxOpgRqOX6jixnKHFxuZ3w3f+iN4nK3wzhMDZDg==
-length: 97637
+edSignature: t5B3NUUMEZTVdYMUSTqMeQ5H/lF0G79KyPlzcmQsy2Mgf/EBV5fIiPNT5lHB2aVa1Ta495zJxd8qdIoO1ifgAA==
+length: 99267
 -->
