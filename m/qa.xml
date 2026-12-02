@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.13 (3477) QA</title>
+      <pubDate>Wed, 02 Dec 2026 23:29:52 +0100</pubDate>
+      <sparkle:version>3477</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.13 (Build 3477)</h2>
+<p>Variator 0.4.1.13 (3477, QA): Keep All after a translation reaches the caption list, the preview and the render, Undo brings the translation back, and switching the market back to the video&#x27;s language just renders the original.</p>
+<h3>Keep All shows the original words everywhere.</h3>
+<p>After a translation, press Keep All or keep one caption: the caption list, the preview and the render show the original words, and the captions stay in the list after Create. Undo brings the translation back, also after a Create.</p>
+<h3>Back to the video&#x27;s own language.</h3>
+<p>Switch the market back to the language the video already speaks: Create renders the original at once, with no translation run and no error.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.13-3477/Variator-0.4.1.13-3477.zip" sparkle:version="3477" sparkle:shortVersionString="0.4.1.13" sparkle:edSignature="BwgJ2eLG/cnHvKskiRSqu9Y223eAFY0CID9nmZ1FQg77kb4DSsYkcbMz2sXny7o3+oDtLsIBqKFFv/8MHvBGBg==" length="1498884848" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.13 (3476) QA</title>
       <pubDate>Wed, 02 Dec 2026 14:35:20 +0100</pubDate>
       <sparkle:version>3476</sparkle:version>
@@ -1291,6 +1308,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: G71h9COjlfQ6tYsLMC/34SzvMDTheuFnNpFNsEP5ecpxf8yanr9SAGjpdnsZ5V56GPMuZ9aaHKiupMz41URTDw==
-length: 112218
+edSignature: QOskBRUqYkG4Pot1AIBBE5qTLZlV6lbL3ojES+QFhRgn1eDYZx14sYss7Ku2C866MeYlF5fvJCP4Q9yb5rwYCA==
+length: 113800
 -->
