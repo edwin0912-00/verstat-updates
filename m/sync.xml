@@ -7,6 +7,71 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.13 (3476)</title>
+      <pubDate>Wed, 02 Dec 2026 15:22:22 +0100</pubDate>
+      <sparkle:version>3476</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.13 (Build 3476)</h2>
+<p>Variator 0.4.1.13 for the team: Re-run in Batch renders the edits you made in Single, a re-queued video stays readable, and a collage recipe keeps your hook choice.</p>
+<h3>A collage recipe keeps your hook choice.</h3>
+<p>Pick a recipe with Proof Collage and Lift Hook over Collage: the hook stays as the recipe set it, Keep or erased under the plate, and clicking the lifted plate shows its shape, colours, size and position.</p>
+<h3>Re-run renders your Single edit.</h3>
+<p>Fix a video in Single, go back to Batch with the Batch tab, press Re-run and Start Batch: the new render carries your edit. Videos you only looked at keep the group recipe, also when the app finishes reading them later.</p>
+<h3>A re-queued video stays readable.</h3>
+<p>After Re-run the queued row keeps its name and buttons visible in the light appearance, also with the pointer over it.</p>
+<h3>A kept hook stays on top of the collage.</h3>
+<p>When the collage cards lie over a hook you keep, the hook is copied and drawn on top of the cards again, as before. Nothing hides it.</p>
+<h3>The erase box sits on the old hook.</h3>
+<p>The erase box on the canvas, its drag and the new words all use the one measured box of the old hook. The erase no longer takes your new words for the old ones, and no strip of old letters stays.</p>
+<h3>Re-run keeps your Single edits.</h3>
+<p>Fix a video in Single, then press Re-run in Batch: that video renders with your edits. Videos you did not edit take the group recipe.</p>
+<h3>Keep All keeps every caption.</h3>
+<p>With Keep All, captions read after you press it stay as they are too.</p>
+<h3>The erase covers the whole old hook.</h3>
+<p>When the burned hook grows or moves during its first seconds, the erase now covers it on every frame, not only the first one. No strip of old letters stays.</p>
+<h3>Select and resize the hook plate.</h3>
+<p>In Single the plate on top can be clicked, moved and scaled. The dashed erase box shows only while you edit an erase, so it no longer takes your clicks.</p>
+<h3>The plate covers the whole old hook in Single.</h3>
+<p>A Replace plate in Single now covers the whole old block, as Batch does, so no old letters peek out at its sides.</p>
+<h3>Cover never offers an erase.</h3>
+<p>Cover puts a plate over the old text and erases nothing, so its card no longer shows the orange Erase button.</p>
+<h3>Cover always draws its plate.</h3>
+<p>After you pick a look without a plate, Cover still draws its plate over the old hook, in Single and in every Batch video. Never two hooks on screen.</p>
+<h3>Changing the font on Cover keeps the plate.</h3>
+<p>A size, weight or colour change made on Cover no longer removes its plate.</p>
+<h3>Cover works on a tiny old hook too.</h3>
+<p>A Batch video whose old hook is very small or not found still gets Cover&#x27;s plate.</p>
+<h3>Cover over a kept hook in Quick.</h3>
+<p>When translation keeps the old hook, Quick now shows Cover&#x27;s plate over it, as Batch already did.</p>
+<h3>Batch keeps the hook&#x27;s balanced lines.</h3>
+<p>A Batch plate breaks its lines the same way as Quick.</p>
+<h3>The hook is found by whole words.</h3>
+<p>A short word like «so» no longer matches inside «also», so the right lines are taken as the hook.</p>
+<h3>Quick review opens the video you clicked.</h3>
+<p>One click on a Batch row selects it at once, so Space opens that video. The old video stops before the next one loads.</p>
+<h3>Quick review steps faster.</h3>
+<p>Opening the review and moving up or down no longer re-checks every file.</p>
+<h3>Export All counts what is really in the folder.</h3>
+<p>A job with one failed result counts as saved once its good result is saved, and a cancelled auto-export never stops a newer one.</p>
+<h3>Collage pictures follow your cards.</h3>
+<p>Every variation gets as many collage pictures as you chose, and a job without a collage records none.</p>
+<h3>Text already in your language is fine.</h3>
+<p>When the hook is already in the market&#x27;s language, the app keeps it instead of saying translation is unavailable. Thai text is now translated as Thai.</p>
+<h3>Chinese keeps brand names.</h3>
+<p>Brand names in Latin letters no longer make a Chinese translation fail.</p>
+<h3>No false alarm next to captions.</h3>
+<p>Phone screen text next to a caption is no longer counted as an old caption left after the erase.</p>
+<h3>Warm works on flat videos.</h3>
+<p>On very flat videos the look still makes a visible change, while Warm stays at half strength.</p>
+<h3>Look sliders reach Auto renders.</h3>
+<p>Warmth, saturation, contrast and brightness now change Auto renders too.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.13-3476/Variator-0.4.1.13-3476.zip" sparkle:version="3476" sparkle:shortVersionString="0.4.1.13" sparkle:edSignature="6PKbkiqImKodyibKDRh106s7Lt3DDvJNQOLDoP1lyECTlT6wTZFhPv4lA7g/uXL7zpDGT8vxSu6KVOwbmc8XAQ==" length="1498818953" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.12 (3396)</title>
       <pubDate>Tue, 01 Dec 2026 14:23:10 +0100</pubDate>
       <sparkle:version>3396</sparkle:version>
@@ -858,6 +923,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: oXUZbSgaWSzSqRCrPidBYmzLPeKzUpC0KaIZTl6KivYUHRQ/c42sdWsfxX9O960lPf8Yuxs7tfQhFienp4V5DQ==
-length: 87025
+edSignature: p4BtqUCyNPkblZEaL6t8JCcWBabG2PiqyhwKIHWiIF8PCvOxjA3+DOhAOThPx0AAYQ9H8a9zwNUdhQOJYqtFCw==
+length: 92489
 -->
