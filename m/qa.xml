@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.13 (3472) QA</title>
+      <pubDate>Wed, 02 Dec 2026 08:17:41 +0100</pubDate>
+      <sparkle:version>3472</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.13 (Build 3472)</h2>
+<p>Variator 0.4.1.13 (3472, QA): one owner of caption choices, round 2. After the translation, Keep All or a Keep on one caption reaches the list, the preview and the render; Undo brings the translation back; the hook keeps its own choice.</p>
+<h3>Keep reaches the list, the preview and the render.</h3>
+<p>After the translation, press Keep All or keep one caption: the list, the preview and the render show the original words; Undo brings the translation back; the hook keeps its own choice.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.13-3472/Variator-0.4.1.13-3472.zip" sparkle:version="3472" sparkle:shortVersionString="0.4.1.13" sparkle:edSignature="HXZJ7GL3N0zTVEZwkCyyniHr9YKkrkM6yh8UnoWTyW8QxIihXUXuy6vgzdBM2zNtplhDpPzRBmqV6bMkhEjACQ==" length="1498835312" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.13 (3471) QA</title>
       <pubDate>Wed, 02 Dec 2026 07:24:15 +0100</pubDate>
       <sparkle:version>3471</sparkle:version>
@@ -1212,6 +1227,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: imlnblL5LM8a+hy7+FB2wvyyWWL/j8hvOmTj5CgajtyuWzLXG5HBSpT5IpwZTzuScw30t8a4d3jkLT9yRXSaDA==
-length: 105104
+edSignature: goZQum/bsAC1SEZg3eJuz0dUhiB9C6NJSkRXM5nlL8xfd7TDVVJ53ydsel7shJ7RUGBsne8prxzFS3eGNiFQCw==
+length: 106456
 -->
