@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.13 (3476) QA</title>
+      <pubDate>Wed, 02 Dec 2026 14:35:20 +0100</pubDate>
+      <sparkle:version>3476</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.13 (Build 3476)</h2>
+<p>Variator 0.4.1.13 for the team: Re-run in Batch renders the edits you made in Single, a re-queued video stays readable, and a collage recipe keeps your hook choice.</p>
+<h3>A collage recipe keeps your hook choice.</h3>
+<p>Pick a recipe with Proof Collage and Lift Hook over Collage: the hook stays as the recipe set it, Keep or erased under the plate, and clicking the lifted plate shows its shape, colours, size and position.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.13-3476/Variator-0.4.1.13-3476.zip" sparkle:version="3476" sparkle:shortVersionString="0.4.1.13" sparkle:edSignature="6PKbkiqImKodyibKDRh106s7Lt3DDvJNQOLDoP1lyECTlT6wTZFhPv4lA7g/uXL7zpDGT8vxSu6KVOwbmc8XAQ==" length="1498818953" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.13 (3475) QA</title>
       <pubDate>Wed, 02 Dec 2026 13:42:30 +0100</pubDate>
       <sparkle:version>3475</sparkle:version>
@@ -1276,6 +1291,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Rn4ZbaQvlYuBpqg4rGRfBOcNXM+sQRakpSCrzN696s+gG5Lji25WKDDdcXqS9t4iENwBYvHjZLm+TtZbOZyeAA==
-length: 110929
+edSignature: G71h9COjlfQ6tYsLMC/34SzvMDTheuFnNpFNsEP5ecpxf8yanr9SAGjpdnsZ5V56GPMuZ9aaHKiupMz41URTDw==
+length: 112218
 -->
