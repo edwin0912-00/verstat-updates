@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.14 (3479) QA</title>
+      <pubDate>Thu, 03 Dec 2026 20:32:23 +0100</pubDate>
+      <sparkle:version>3479</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.14 (Build 3479)</h2>
+<p>Variator 0.4.1.14: Keep All after a translation keeps the original words everywhere, subtitles under a kept or replaced hook are translated, names and brands in subtitles stay as they are, the video&#x27;s own language works as a market, and Batch keeps a render made in Single.</p>
+<h3>Keep All keeps the original words everywhere.</h3>
+<p>After a translation, Keep All or a Keep on one caption shows the original words in the caption list, the preview and the render, and the captions stay in the list after Create. Undo brings the translation back. Switching the market back to the video&#x27;s own language renders the original at once.</p>
+<h3>Subtitles under the hook are translated too.</h3>
+<p>Subtitles that appear while the old hook is on screen are now translated with the rest, with Keep and with Replace: only the hook&#x27;s own lines follow the hook&#x27;s choice.</p>
+<h3>No ghost of the old word.</h3>
+<p>A translated subtitle no longer shows a faint copy of the old word behind it. When a very short word cannot be erased exactly, the app stops at once and names the word instead of failing after a long wait.</p>
+<h3>The collage never hides your kept hook.</h3>
+<p>When collage cards cover a hook you keep, a copy of the hook sits on top in Batch too, also when you kept the hook yourself before choosing a collage recipe. The copy never erases the original.</p>
+<h3>Batch keeps the render you made in Single.</h3>
+<p>Open a Batch video in Single and render it, also without changes: back in Batch its row shows Completed with that render, and Start Batch does not render it again.</p>
+<h3>The video&#x27;s own language works as a market.</h3>
+<p>Picking the language the video is already in no longer asks for a translation into the same language. You can still remove or rewrite one subtitle on it, the caption list keeps every row, and the preview and the export match.</p>
+<h3>Names and brands in subtitles stay as they are.</h3>
+<p>A subtitle with a name or a brand the translator keeps, such as YOPE or Snapchat, no longer stops the translation; it stays in its original letters.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.14-3479/Variator-0.4.1.14-3479.zip" sparkle:version="3479" sparkle:shortVersionString="0.4.1.14" sparkle:edSignature="moM6qfWv7sx20LYpiHu/pLcnjZiqCyz8WLhHbxLw8V03kSAprODvZQeYNjjdGUxm75JNz2BmbSBY4MiH/LaNBA==" length="1498932514" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.14 (3478) QA</title>
       <pubDate>Thu, 03 Dec 2026 06:29:28 +0100</pubDate>
       <sparkle:version>3478</sparkle:version>
@@ -1331,6 +1358,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: KfZbcNzbLdv/G+gRPWirfuj1g6tNl9rGJPv7ZKIi051Q5f0naqcodM6eJkyU9crcZUS+gPzbSZKdrje4tH+xBA==
-length: 116175
+edSignature: t8l16V/DAhjHPE45sCkO+GhNh5L5e9UTEzkndJpj9OD8J/FV0Iv9mp+kGC/FdGpyD9zHx6TLVWqFj4bh2Ql/Dw==
+length: 119142
 -->
