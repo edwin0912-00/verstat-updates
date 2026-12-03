@@ -7,6 +7,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.14 (3478) QA</title>
+      <pubDate>Thu, 03 Dec 2026 06:29:28 +0100</pubDate>
+      <sparkle:version>3478</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.14 (Build 3478)</h2>
+<p>Variator 0.4.1.14: Keep All after a translation keeps the original words everywhere, subtitles under a kept hook are translated, the collage keeps your hook visible in Batch too, and Re-run keeps a render made in Single.</p>
+<h3>Keep All keeps the original words everywhere.</h3>
+<p>After a translation, Keep All or a Keep on one caption shows the original words in the caption list, the preview and the render, and the captions stay in the list after Create. Undo brings the translation back. Switching the market back to the video&#x27;s own language renders the original at once.</p>
+<h3>Subtitles under the hook are translated too.</h3>
+<p>Subtitles that appear while the old hook is on screen are now translated with the rest, and with Replace they are no longer erased: only the hook&#x27;s own lines follow the hook&#x27;s choice.</p>
+<h3>No ghost of the old word.</h3>
+<p>A translated subtitle no longer shows a faint copy of the old word behind it. When a very short word cannot be erased exactly, the app stops at once and names the word instead of failing after a long wait.</p>
+<h3>The collage never hides your kept hook.</h3>
+<p>When collage cards cover a hook you keep, a copy of the hook sits on top in Batch too, also when you kept the hook yourself before choosing a collage recipe. The copy never erases the original.</p>
+<h3>Batch keeps the render you made in Single.</h3>
+<p>Open a Batch video in Single, render it without changes and move on to the next one: the Batch row keeps that render.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.14-3478/Variator-0.4.1.14-3478.zip" sparkle:version="3478" sparkle:shortVersionString="0.4.1.14" sparkle:edSignature="xiqF4t3GpQC/QgAMG8wBQXdlYaxab8BWrClmPd1K7uAtQ7EL81feX2ekkTnoUCY73wbYWlw04iBv2liAsAw4BA==" length="1498890104" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.13 (3477) QA</title>
       <pubDate>Wed, 02 Dec 2026 23:29:52 +0100</pubDate>
       <sparkle:version>3477</sparkle:version>
@@ -1308,6 +1331,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: QOskBRUqYkG4Pot1AIBBE5qTLZlV6lbL3ojES+QFhRgn1eDYZx14sYss7Ku2C866MeYlF5fvJCP4Q9yb5rwYCA==
-length: 113800
+edSignature: KfZbcNzbLdv/G+gRPWirfuj1g6tNl9rGJPv7ZKIi051Q5f0naqcodM6eJkyU9crcZUS+gPzbSZKdrje4tH+xBA==
+length: 116175
 -->
