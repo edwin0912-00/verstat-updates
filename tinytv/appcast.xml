@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>tinyTV</title>
+        <item>
+            <title>0.2.98</title>
+            <pubDate>Thu, 03 Dec 2026 22:01:45 +0100</pubDate>
+            <sparkle:version>98</sparkle:version>
+            <sparkle:shortVersionString>0.2.98</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[tinyTV 0.2.98 updates the menu-bar client (WatchMini, ServerSetup, and Update History link). It does not update or restart tinyTVCore.
+
+Updates are authenticated by the tinyTV Sparkle EdDSA key. The app bundle is ad-hoc signed and is not notarized.
+]]></description>
+            <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/tinytv-v0.2.98/tinyTV-0.2.98-arm64.zip" length="5151863" type="application/octet-stream" sparkle:edSignature="G6e959QlObiAClC02r5NoR1WKJNmlnMUxRh5I10vZcZRr7DRA/oaG0sYFPALJ0nvbT+htf3ZA3gLEziV9VcIDw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: kCggXl2/Bpg49nh9sFeZqJ3DEp6cugOhX5UYeG4FRWPYo9gTBKUVEkxeeDoUE5GJc4ZJeXhH5Rxxump3PEKWDg==
+length: 1472
+-->
