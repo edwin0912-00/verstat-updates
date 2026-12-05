@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.15 (3480) QA</title>
+      <pubDate>Sat, 05 Dec 2026 02:31:49 +0100</pubDate>
+      <sparkle:version>3480</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.15 (Build 3480)</h2>
+<p>Variator 0.4.1.15: a hook in another language than the speech translates to the market again, a kept hook keeps its own words in the export and in every Batch video, and Batch keeps everything a Single render hands it, also its warnings and after an Undo.</p>
+<h3>A hook in another language translates again.</h3>
+<p>When the hook on the video is written in another language than the speech, for example an English hook on a Spanish video, it translates to the market from its own language again instead of failing.</p>
+<h3>A kept hook keeps its own words in the export.</h3>
+<p>With Hook: Keep and a market, the export shows the same original hook words as the editor, also with a collage. Removing the collage takes its lifted hook copy away too, and a Batch video never shows the hook of another video.</p>
+<h3>Batch keeps everything a Single render hands it.</h3>
+<p>A render made in Single always completes the Batch row of the same video, is saved at once, keeps its quality warnings so Needs attention still shows it, and reaches the row also after an Undo back to Single.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.15-3480/Variator-0.4.1.15-3480.zip" sparkle:version="3480" sparkle:shortVersionString="0.4.1.15" sparkle:edSignature="a25xgGow5R+rUR+xmBCsRDBmWEzxWb1d2XC9elWAG+hDZwihaio4coZc3ZFDbo6cyAmDn9qMfDip7l+XavIYCw==" length="1498923401" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.14 (3479) QA</title>
       <pubDate>Thu, 03 Dec 2026 20:32:23 +0100</pubDate>
       <sparkle:version>3479</sparkle:version>
@@ -1358,6 +1377,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: t8l16V/DAhjHPE45sCkO+GhNh5L5e9UTEzkndJpj9OD8J/FV0Iv9mp+kGC/FdGpyD9zHx6TLVWqFj4bh2Ql/Dw==
-length: 119142
+edSignature: HpEH6FiDpIXHXLTA836W1gekomyO6IEPuglhJpI1sCOI02QEYK1zchwVX6L0Suu4PfWAKMx46dKG1VSRflQ7Cg==
+length: 121084
 -->
