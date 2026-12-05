@@ -4,20 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>tinyTV</title>
         <item>
-            <title>0.2.99</title>
-            <pubDate>Fri, 04 Dec 2026 20:08:50 +0100</pubDate>
-            <sparkle:version>99</sparkle:version>
-            <sparkle:shortVersionString>0.2.99</sparkle:shortVersionString>
+            <title>0.2.100</title>
+            <pubDate>Sat, 05 Dec 2026 19:52:25 +0100</pubDate>
+            <sparkle:version>100</sparkle:version>
+            <sparkle:shortVersionString>0.2.100</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[tinyTV 0.2.99 updates the menu-bar client (native macOS fullscreen for PiP watch window with double-click and Escape support). It does not update or restart tinyTVCore.
+            <description sparkle:format="markdown"><![CDATA[tinyTV 0.2.100 updates the menu-bar client (built-in tinytv.local reliability with serverId-verified fallback). It does not update or restart tinyTVCore.
 
 Updates are authenticated by the tinyTV Sparkle EdDSA key. The app bundle is ad-hoc signed and is not notarized.
 ]]></description>
-            <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/tinytv-v0.2.99/tinyTV-0.2.99-arm64.zip" length="5159372" type="application/octet-stream" sparkle:edSignature="3/efFeVs3HqZJORE99Q1mH4n+J0ervNfBsBuM7CMG2dLvijWvNfX6pkGEHvPWe/jngz7hn7eRZAicftDLgZyBw=="></enclosure>
+            <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/tinytv-v0.2.100/tinyTV-0.2.100-arm64.zip" length="5188393" type="application/octet-stream" sparkle:edSignature="FeE6dXU3xLdoJhf2s0mwdmquYWvFv44OcNMYhKD3gizcEy50+j/Up1ON933OBG6/NbvQ8OJWFVH28PucBvEtDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MRyt0WkwlVXSANXbCM7bNjDRpXOyKy/B5TPVVp2wzMNmpmz5jEmbkCbNWNJgZsTw2PSBcNFt8BChE5fsc4X7CA==
-length: 1506
+edSignature: A4yalSDo/20+b891V/+N6ixjbcUQGvytwjVe1L6N2wW+j4W+7tNBbtrcQ/6wKigG3Ymgab8m0chhOA5SnQaEBA==
+length: 1496
 -->
