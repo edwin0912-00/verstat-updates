@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.16 (3542) QA</title>
+      <pubDate>Mon, 07 Dec 2026 08:14:12 +0100</pubDate>
+      <sparkle:version>3542</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.16 (Build 3542)</h2>
+<p>Variator 0.4.1.16: dragging the end of the Subtitles bar to or past the end of the clip no longer closes the app.</p>
+<h3>Moving the end of the subtitles no longer closes the app.</h3>
+<p>Dragging the right edge of the Subtitles bar to the end of the clip or past it keeps the preview running; before, the app could quit at once.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.16-3542/Variator-0.4.1.16-3542.zip" sparkle:version="3542" sparkle:shortVersionString="0.4.1.16" sparkle:edSignature="zdKpbhMW6fzXs7zD2a8mO/pYDlNuHZbnBWamwJ/qqY18WRm9oRGwmo2hYpKIpQ978al2HjDNMgTRO7Wb6SWIAQ==" length="1499178044" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.15 (3541) QA</title>
       <pubDate>Mon, 07 Dec 2026 02:11:48 +0100</pubDate>
       <sparkle:version>3541</sparkle:version>
@@ -1423,6 +1438,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: gyvZXyh8+MxVYAmumrLTuANrNkS5D55fBnCD76+/p6JhMsHO6/P28iVH9iu6j/RuxMd9jLqshtvb1NLQ3y/ZBw==
-length: 125347
+edSignature: DTk7wZFQVAjJG97PcaWlpTzWNKOrv7z1hZhYMS5AnxPmvqa9BwXSMmXCfTT7/sNvYClo87PgmHc2xZTcFSJlDQ==
+length: 126539
 -->
