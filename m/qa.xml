@@ -7,6 +7,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.15 (3544) QA</title>
+      <pubDate>Mon, 07 Dec 2026 15:45:34 +0100</pubDate>
+      <sparkle:version>3544</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.15 (Build 3544)</h2>
+<p>Interim test build of the 0.4.2 line: the render cache strip is back, translation stops say what to do, subtitles from speech are exported translated, and dragging an edge past the clip end no longer closes the app.</p>
+<h3>The render cache strip under the scrubber is back.</h3>
+<p>The strip under the scrubber shows again which parts of the preview are already rendered, and the preview&#x27;s frame clock no longer blocks the app while it reads the video.</p>
+<h3>A stopped translation says what happened and what to do.</h3>
+<p>When translation stops, the message names what went wrong and the one action that helps, for example turning translation off with «Off / Keep Original» in Target Market, in Single and in Batch.</p>
+<h3>Translation reads fewer video frames.</h3>
+<p>Localization decodes fewer frames of the video while it reads and checks the text, with the same picture as before.</p>
+<h3>Moving the end of a scene or of the subtitles no longer closes the app.</h3>
+<p>Dragging the right edge of the last scene or of the Subtitles bar to the end of the clip or past it keeps the preview running, also with Cut Transitions; before, the app could quit at once.</p>
+<h3>Subtitles from speech are exported in the target market&#x27;s language.</h3>
+<p>With a Target Market other than the spoken language, the exported video now shows the translated subtitles from speech that the editor already showed, instead of the spoken words.</p>
+<h3>Correction to build 3541: a translation asked while the speech is being read waits for it.</h3>
+<p>Build 3541&#x27;s notes said a market can be picked while the speech is being read; the Target Market picker is not available then. What the fix does: a translation the app is asked for while it is still busy reading the speech waits for that step and then runs, instead of being dropped without a word.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.15-3544/Variator-0.4.1.15-3544.zip" sparkle:version="3544" sparkle:shortVersionString="0.4.1.15" sparkle:edSignature="yVT3NkSScIk0ZAPJKDEZOzjbntmJw7xasXAWpXW4xilS0uukNhXOP1KXD1tGhMAvq6Y7YVz7Z6eBe82mPA5UCg==" length="1498988907" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.16 (3543) QA</title>
       <pubDate>Mon, 07 Dec 2026 12:30:14 +0100</pubDate>
       <sparkle:version>3543</sparkle:version>
@@ -1453,6 +1478,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: JdPOtdaqt5yVF7lu4YXdjhWlx9tsFe+ZjJpMS81+9qqcQd4VxeC7aVsV8h8JZN9YQogHgFxVq0tDQFYC0MHuBg==
-length: 127807
+edSignature: 4cLx6lhhi7XVlYYhTCekyex7V5EGzZVq14n5mDXx78rxDIgzlKGUtoecbIEElecXfRMcx/TqKG8kYICZMzOuCw==
+length: 130525
 -->
