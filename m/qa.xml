@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.15 (3541) QA</title>
+      <pubDate>Mon, 07 Dec 2026 02:11:48 +0100</pubDate>
+      <sparkle:version>3541</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.15 (Build 3541)</h2>
+<p>Interim test build of the 0.4.2 line: error messages are written once in plain words in Single and Batch, and nine carried fixes for translation, the burned hook span and canvas handles.</p>
+<h3>An error is explained once, in plain words.</h3>
+<p>When a render, a Batch job or a session fails, the message is translated into plain words exactly once, in Single and in Batch, and a late failure no longer wipes a finished video&#x27;s result.</p>
+<h3>A sentence the engine did not translate is reported.</h3>
+<p>A sentence that came back unchanged from the translation engine is now shown as not translated instead of passing as done.</p>
+<h3>The hook&#x27;s own script picks the reader.</h3>
+<p>The text reader for the hook is chosen by the hook&#x27;s own script, so hooks in other alphabets are read more reliably.</p>
+<h3>A market picked during transcription still translates.</h3>
+<p>Choosing a market while the speech is still being transcribed now translates as soon as the transcription ends.</p>
+<h3>The burned hook is covered up to its last frame.</h3>
+<p>The hook span reaches the last frame that still shows the hook, also after a cut where the reader stops seeing it.</p>
+<h3>Canvas corner handles have names.</h3>
+<p>The corner scale handles on the canvas are named for accessibility and testing.</p>
+<h3>Localization checks use less memory.</h3>
+<p>The localization check keeps a capped number of decoded frames, so long videos use less memory.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.15-3541/Variator-0.4.1.15-3541.zip" sparkle:version="3541" sparkle:shortVersionString="0.4.1.15" sparkle:edSignature="j3d8nNnj/FL9rI1h8iECJ/aBmx9m2kSEEqaPOZVTyo0Q+T2QGcxrnIp0r0oeNutWYFXQdZy/ZoXk2CeDyelZAg==" length="1499200713" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.15 (3481) QA</title>
       <pubDate>Sat, 05 Dec 2026 06:35:30 +0100</pubDate>
       <sparkle:version>3481</sparkle:version>
@@ -1396,6 +1423,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 0GQKGci6dUuysirkM0vFHC9O3RHUu1AkGuRLOU21UTB/OnBpJ8eWdOTYqjQe+cqJxNKFD7JVv3l22AYISFf6Aw==
-length: 123026
+edSignature: gyvZXyh8+MxVYAmumrLTuANrNkS5D55fBnCD76+/p6JhMsHO6/P28iVH9iu6j/RuxMd9jLqshtvb1NLQ3y/ZBw==
+length: 125347
 -->
