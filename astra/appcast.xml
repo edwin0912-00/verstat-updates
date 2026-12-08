@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.18 (3588)</title>
+      <pubDate>Tue, 08 Dec 2026 19:59:41 +0100</pubDate>
+      <sparkle:version>3588</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.18 (Build 3588)</h2>
+<p>Variator 0.4.1.18: the white plate over a replaced hook now also hides the old hook on the first frames of videos that open with a cover frame, and if you choose Replace before the app has finished reading the hook, the hook words appear in Replace as soon as they are read.</p>
+<h3>The white plate also hides the old hook on the first frames.</h3>
+<p>When a video opens with a short cover frame where the same hook text is bigger or placed higher, the first frames now show the first frame of the video itself, so the old hook text never shows around the plate, also in the phone preview.</p>
+<h3>Replace gets the hook words even when chosen early.</h3>
+<p>After Apply Recipe, if you choose Replace before the app has finished reading the hook, the hook words now appear in Replace as soon as they are read. Create no longer stops with «Enter replacement text». Words you typed yourself are never overwritten.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.18-3588/Variator-0.4.1.18-3588.zip" sparkle:version="3588" sparkle:shortVersionString="0.4.1.18" sparkle:edSignature="fDbqFLtMR6+aBY5FcK1MhRgWf2ydxC6MDo+HxjOB87EeUaNIGvG/4tspEht2HcE39Dq9DexCa7mgezQZJujDDQ==" length="1499358646" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.16 (3586)</title>
       <pubDate>Tue, 08 Dec 2026 12:52:56 +0100</pubDate>
       <sparkle:version>3586</sparkle:version>
@@ -998,6 +1015,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: rMw1lrtDbKG5ASd7Kz4105ouCoGyXUuXGti48Pw/lRmnfmxOjcdsIzPDerzFP6swMWlDX8k/pKP5dKmDR6+mDQ==
-length: 100718
+edSignature: 28NLxldBSJd0h3izTZ3YSCTSk5/+Ixy/oTVSo/WqgeTG30YYYVeZ3s7h+COfPwr2hLYlDwouLCSDl7ryWVeEAQ==
+length: 102490
 -->
