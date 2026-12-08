@@ -7,6 +7,39 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.16 (3586)</title>
+      <pubDate>Tue, 08 Dec 2026 12:52:56 +0100</pubDate>
+      <sparkle:version>3586</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.16 (Build 3586)</h2>
+<p>Variator 0.4.1.16: the white plate over a replaced hook follows each line of the text and no longer sits on a smeared patch, the hook collage covers burned subtitles fully or stays clear of them, hook emojis are recognized, exports keep their quality, and moving the end of a scene past the clip end no longer closes the app.</p>
+<h3>The white plate follows each line of the hook text.</h3>
+<p>When the hook has lines of different width, the plate now steps with the lines instead of drawing one square box around all of them. It still hides the old hook text completely.</p>
+<h3>Hook collage images cover burned subtitles fully or stay clear of them.</h3>
+<p>On a long video the collage images no longer cut through a line of burned text: each line is either hidden completely or left completely visible.</p>
+<h3>Hook emojis are read in the app as in the preview.</h3>
+<p>The app reads the hook from the same full frame as the preview, so emojis next to the hook text are found, and stray single letters at the edge of a line are no longer added to the hook.</p>
+<h3>Exports keep the chosen quality.</h3>
+<p>A constant-quality export is no longer capped by an extra bitrate limit, so the export looks as sharp as the chosen quality.</p>
+<h3>After Apply Recipe the app shows that it is still preparing the hook.</h3>
+<p>While the app still reads the hook text and places the new hook, the status bar and the status pill say that it works on the hook instead of Ready, so you can see it is not stuck. A slow planner on a busy Mac is no longer stopped after 2 seconds.</p>
+<h3>The white plate over a replaced hook no longer sits on a smeared patch.</h3>
+<p>When the new white plate fully hides the old hook text, the app no longer erases that text first, so no blurred patch shows around the plate. The plate follows the shape of the text lines. If the plate does not hide the old hook completely, the old text is still erased.</p>
+<h3>Hook emojis that are wide, hollow or small are recognized.</h3>
+<p>The hook reader reads the full-size video instead of a small thumbnail, so emojis next to the hook text are found and handled with the text, also for a hook at the bottom of a long video.</p>
+<h3>Moving the end of a scene or of the subtitles no longer closes the app.</h3>
+<p>Dragging the right edge of the last scene or of the Subtitles bar to the end of the clip or past it keeps the preview running, also with Cut Transitions; before, the app could quit at once.</p>
+<h3>Moving the end of a scene or of the subtitles no longer closes the app.</h3>
+<p>Dragging the right edge of the last scene or of the Subtitles bar to the end of the clip or past it keeps the preview running, also with Cut Transitions; before, the app could quit at once.</p>
+<h3>Moving the end of the subtitles no longer closes the app.</h3>
+<p>Dragging the right edge of the Subtitles bar to the end of the clip or past it keeps the preview running; before, the app could quit at once.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.16-3586/Variator-0.4.1.16-3586.zip" sparkle:version="3586" sparkle:shortVersionString="0.4.1.16" sparkle:edSignature="kLkU0idOjTq7HS9T/cZwha2ZrFhSD54DuYNhFU60nDFupAZ3/sDJlHfOU9Nk5TgL0gwZpITeEGcwr/SDFi6aCQ==" length="1499313863" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.15 (3481)</title>
       <pubDate>Mon, 07 Dec 2026 00:08:47 +0100</pubDate>
       <sparkle:version>3481</sparkle:version>
@@ -969,6 +1002,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: BXooKxygvgnjKDvJrTYEL1sDtGtob+7GWeFEc1UfPcelIkrWsIcnGGaRG7OAc1eTjnHBPfqBK3UFJPagLi8ECQ==
-length: 97392
+edSignature: AeXhrZ6oLJ3cCHMK15ACyWfN8yg4qqLqOCnNsRTWpCjoqDjWF/rgaX2BiZkCMHk0rqiK09N0oiv2/rYmpf7nCQ==
+length: 101212
 -->
