@@ -32,10 +32,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <p>The hook reader reads the full-size video instead of a small thumbnail, so emojis next to the hook text are found and handled with the text, also for a hook at the bottom of a long video.</p>
 <h3>Moving the end of a scene or of the subtitles no longer closes the app.</h3>
 <p>Dragging the right edge of the last scene or of the Subtitles bar to the end of the clip or past it keeps the preview running, also with Cut Transitions; before, the app could quit at once.</p>
-<h3>Moving the end of a scene or of the subtitles no longer closes the app.</h3>
-<p>Dragging the right edge of the last scene or of the Subtitles bar to the end of the clip or past it keeps the preview running, also with Cut Transitions; before, the app could quit at once.</p>
-<h3>Moving the end of the subtitles no longer closes the app.</h3>
-<p>Dragging the right edge of the Subtitles bar to the end of the clip or past it keeps the preview running; before, the app could quit at once.</p>
       ]]></description>
       <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.16-3586/Variator-0.4.1.16-3586.zip" sparkle:version="3586" sparkle:shortVersionString="0.4.1.16" sparkle:edSignature="kLkU0idOjTq7HS9T/cZwha2ZrFhSD54DuYNhFU60nDFupAZ3/sDJlHfOU9Nk5TgL0gwZpITeEGcwr/SDFi6aCQ==" length="1499313863" type="application/octet-stream"/>
     </item>
@@ -1002,6 +998,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: AeXhrZ6oLJ3cCHMK15ACyWfN8yg4qqLqOCnNsRTWpCjoqDjWF/rgaX2BiZkCMHk0rqiK09N0oiv2/rYmpf7nCQ==
-length: 101212
+edSignature: rMw1lrtDbKG5ASd7Kz4105ouCoGyXUuXGti48Pw/lRmnfmxOjcdsIzPDerzFP6swMWlDX8k/pKP5dKmDR6+mDQ==
+length: 100718
 -->
