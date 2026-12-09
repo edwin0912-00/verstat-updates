@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.19 (3592) QA</title>
+      <pubDate>Wed, 09 Dec 2026 11:10:51 +0100</pubDate>
+      <sparkle:version>3592</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.19 (Build 3592)</h2>
+<p>Variator 0.4.1.19: a last hook line that is read clearly in only a few frames is erased too.</p>
+<h3>A hook line read weakly in several frames is erased too.</h3>
+<p>When the last hook line is hard to read but shows the same words in most frames, it is now erased with the other lines, and a stray single-frame reading no longer hides it.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.19-3592/Variator-0.4.1.19-3592.zip" sparkle:version="3592" sparkle:shortVersionString="0.4.1.19" sparkle:edSignature="2Hm2O9uOC6DpAFLbzUQRuTND6BUm43LYLnsse5d7udAYSRU8nd2xqBnlsM7imMZXi2hTTsAewOmt8EHwdaXxBw==" length="1499393597" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.19 (3591) QA</title>
       <pubDate>Wed, 09 Dec 2026 10:40:21 +0100</pubDate>
       <sparkle:version>3591</sparkle:version>
@@ -1516,6 +1531,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 0FOe+s/sVas97ggcWD8NaaVn/Nn9UyOJtXHcGpq0ccn9VoWonjlIvAzSQUTl0AtjhOpIkd8HJpheIlyGn4/3BA==
-length: 133904
+edSignature: dk4CXfqfQejIk0AHIaGm+9UeP6aqR3Y7+ATQxYlI/0QvVtmjFLRLlnbX+oVc2clg2MeOLdToXTOuruJkT/urAA==
+length: 135105
 -->
