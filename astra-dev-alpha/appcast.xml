@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.19 (3594)</title>
+      <pubDate>Wed, 09 Dec 2026 13:25:27 +0100</pubDate>
+      <sparkle:version>3594</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.19 (Build 3594)</h2>
+<p>Variator 0.4.1.19: the hook stays ready after you switch to Batch and back, a second Replace reuses the erased video instead of waiting a minute, faint last hook lines are erased too, the first frames of videos that open with a cover frame no longer show the old hook, and the app uses far less power while it waits.</p>
+<h3>Cover frames are matched safely.</h3>
+<p>The first frames are replaced only when the edited video has the same length as the original, and the right main frame is found by time.</p>
+<h3>No old hook around the plate in the first frames.</h3>
+<p>When a video starts with a short cover frame and you replace its hook, the first frames now show the clean video with your plate, also at a changed speed.</p>
+<h3>A hook line read weakly in several frames is erased too.</h3>
+<p>When the last hook line is hard to read but shows the same words in most frames, it is now erased with the other lines, and a stray single-frame reading no longer hides it.</p>
+<h3>A faint last hook line is erased too.</h3>
+<p>A hook line that is hard to read, for example white text over a white shirt, is now erased with the rest, so the preview no longer shows that line twice.</p>
+<h3>The app uses far less power while it waits for you.</h3>
+<p>The glow around the status card no longer keeps the processor busy while the app stands idle, and it stops completely when the window is hidden or covered.</p>
+<h3>The hook stays ready after you switch to Batch and back.</h3>
+<p>Opening the same video again from Batch keeps its erased video, its hook text and its plate, so the hook does not disappear and does not need a new erase.</p>
+<h3>Replace again no longer waits more than a minute.</h3>
+<p>When the old hook is already erased, a second Replace or a plate move reuses that erased video instead of starting the long erase again.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.19-3594/Variator-0.4.1.19-3594.zip" sparkle:version="3594" sparkle:shortVersionString="0.4.1.19" sparkle:edSignature="poUMW4j/GICYvQm20PjKYuues3+QOZSOMR1VnaHJZdyWuqmToRO2zMhWaa8d0jQu+dr6LWj6sBFKagP1mxNsDA==" length="1499402414" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.18 (3588)</title>
       <pubDate>Tue, 08 Dec 2026 19:59:41 +0100</pubDate>
       <sparkle:version>3588</sparkle:version>
@@ -1015,6 +1042,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 28NLxldBSJd0h3izTZ3YSCTSk5/+Ixy/oTVSo/WqgeTG30YYYVeZ3s7h+COfPwr2hLYlDwouLCSDl7ryWVeEAQ==
-length: 102490
+edSignature: +b2zadHWopmbsUlWnPTMieLx4fjEKs09/2eWw3xgwztT8aasyX6dozvoyCbvkzk+rBQX+E91KBxPtF1NW3XfBg==
+length: 105182
 -->
