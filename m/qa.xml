@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.19 (3590) QA</title>
+      <pubDate>Wed, 09 Dec 2026 09:46:13 +0100</pubDate>
+      <sparkle:version>3590</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.19 (Build 3590)</h2>
+<p>Variator 0.4.1.19: the replaced hook keeps its erased video after a switch to Batch and back, a second Replace no longer starts a new long erase, the white plate covers the first frames also at a changed speed, and a hidden last hook line is erased too.</p>
+<h3>The hook stays ready after you switch to Batch and back.</h3>
+<p>Opening the same video again from Batch keeps its erased video, its hook text and its plate, so the hook does not disappear and does not need a new erase.</p>
+<h3>Replace again no longer waits more than a minute.</h3>
+<p>When the old hook is already erased, a second Replace or a plate move reuses that erased video instead of starting the long erase again.</p>
+<h3>The white plate covers the first frames also at a changed speed.</h3>
+<p>With a speed change such as 1.20x, the first frames of the export now also show the erased video under the plate, so the old hook never shows around it.</p>
+<h3>A faint last hook line is erased too.</h3>
+<p>A hook line that is hard to read, for example white text over a white shirt, is now erased with the rest, so the preview no longer shows that line twice.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.19-3590/Variator-0.4.1.19-3590.zip" sparkle:version="3590" sparkle:shortVersionString="0.4.1.19" sparkle:edSignature="7WjSYTCGV55T7gc7uWP7WS66OcUq6+qZ8pMomzDXKJyKqmnR6n0UJp5V95cMCcV24UFS6PkzY1qL4/vUVvXgAQ==" length="1499400439" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.15 (3544) QA</title>
       <pubDate>Mon, 07 Dec 2026 15:45:34 +0100</pubDate>
       <sparkle:version>3544</sparkle:version>
@@ -1478,6 +1499,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 4cLx6lhhi7XVlYYhTCekyex7V5EGzZVq14n5mDXx78rxDIgzlKGUtoecbIEElecXfRMcx/TqKG8kYICZMzOuCw==
-length: 130525
+edSignature: PZdbF2jGoElQ5psxuvj6oLaUcFA38pKvzXXUHvFlqmV8GWZxEwDhDq8Y0EFYuzfcxxQj4PkL2aIZa8fOytgCAQ==
+length: 132514
 -->
