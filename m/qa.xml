@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.20 (3596) QA</title>
+      <pubDate>Wed, 09 Dec 2026 19:33:01 +0100</pubDate>
+      <sparkle:version>3596</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.20 (Build 3596)</h2>
+<p>Variator 0.4.1.20: when the old hook is erased, the white plate now hugs each line of the new hook, in Single and in Batch.</p>
+<h3>The white plate hugs each line.</h3>
+<p>When the old hook is erased, the white plate under your new hook follows each line with the same small margin, in Single and in Batch, so there are no wide empty white edges. The app checks the erase under that exact plate; if any old text would show beside it, the plate still covers the old text.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.20-3596/Variator-0.4.1.20-3596.zip" sparkle:version="3596" sparkle:shortVersionString="0.4.1.20" sparkle:edSignature="m7U2/lNAa7XnB3cxzbWa4yMeBC1i0y3wkEI+725GIPMnNDq3/p/OA/8Lf7QLVQG6S6p4VFWF+s3HMm/FSg12Dg==" length="1499469610" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.19 (3594) QA</title>
       <pubDate>Wed, 09 Dec 2026 12:04:24 +0100</pubDate>
       <sparkle:version>3594</sparkle:version>
@@ -1546,6 +1561,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 3t+owNM8rclkdrNIdkVGz4df5+eyws/+xEaxnmuBdxBsqsSSMox/KkNskRmIFRWvnjtokv8ixyz3sCGxCGghAw==
-length: 136253
+edSignature: OpuWkyOg8TbDq850Fdng7RDE6u7P9pNo2IHUZjyFcPsEFHZgg0jdvy7VU7PJGbePYrV+UjPBQ0mShCrJSlnNBQ==
+length: 137586
 -->
