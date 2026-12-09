@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.19 (3591) QA</title>
+      <pubDate>Wed, 09 Dec 2026 10:40:21 +0100</pubDate>
+      <sparkle:version>3591</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.19 (Build 3591)</h2>
+<p>Variator 0.4.1.19: a hidden last hook line is erased too, and the idle app uses far less power.</p>
+<h3>A faint last hook line is erased too.</h3>
+<p>A hook line that is hard to read, for example white text over a white shirt, is now erased with the rest, so the preview no longer shows that line twice.</p>
+<h3>The app uses far less power while it waits for you.</h3>
+<p>The glow around the status card no longer keeps the processor busy while the app stands idle, and it stops completely when the window is hidden or covered.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.19-3591/Variator-0.4.1.19-3591.zip" sparkle:version="3591" sparkle:shortVersionString="0.4.1.19" sparkle:edSignature="OSKYZ9bI6qQSW77wsVYsvh+1ZfT6PUsS/DCW89S/E3PfX4fxScrkO7Plb/QnDpXbbgvWd0oFdsixxJGJeNjaBg==" length="1499395118" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.19 (3590) QA</title>
       <pubDate>Wed, 09 Dec 2026 09:46:13 +0100</pubDate>
       <sparkle:version>3590</sparkle:version>
@@ -1499,6 +1516,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: PZdbF2jGoElQ5psxuvj6oLaUcFA38pKvzXXUHvFlqmV8GWZxEwDhDq8Y0EFYuzfcxxQj4PkL2aIZa8fOytgCAQ==
-length: 132514
+edSignature: 0FOe+s/sVas97ggcWD8NaaVn/Nn9UyOJtXHcGpq0ccn9VoWonjlIvAzSQUTl0AtjhOpIkd8HJpheIlyGn4/3BA==
+length: 133904
 -->
