@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.19 (3594) QA</title>
+      <pubDate>Wed, 09 Dec 2026 12:04:24 +0100</pubDate>
+      <sparkle:version>3594</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.19 (Build 3594)</h2>
+<p>Variator 0.4.1.19: the cover-frame fix also checks that the edited video keeps the original length.</p>
+<h3>Cover frames are matched safely.</h3>
+<p>The first frames are replaced only when the edited video has the same length as the original, and the right main frame is found by time.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.19-3594/Variator-0.4.1.19-3594.zip" sparkle:version="3594" sparkle:shortVersionString="0.4.1.19" sparkle:edSignature="poUMW4j/GICYvQm20PjKYuues3+QOZSOMR1VnaHJZdyWuqmToRO2zMhWaa8d0jQu+dr6LWj6sBFKagP1mxNsDA==" length="1499402414" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.19 (3592) QA</title>
       <pubDate>Wed, 09 Dec 2026 11:10:51 +0100</pubDate>
       <sparkle:version>3592</sparkle:version>
@@ -1531,6 +1546,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: dk4CXfqfQejIk0AHIaGm+9UeP6aqR3Y7+ATQxYlI/0QvVtmjFLRLlnbX+oVc2clg2MeOLdToXTOuruJkT/urAA==
-length: 135105
+edSignature: 3t+owNM8rclkdrNIdkVGz4df5+eyws/+xEaxnmuBdxBsqsSSMox/KkNskRmIFRWvnjtokv8ixyz3sCGxCGghAw==
+length: 136253
 -->
