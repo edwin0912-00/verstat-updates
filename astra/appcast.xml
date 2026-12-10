@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.20 (3599)</title>
+      <pubDate>Thu, 10 Dec 2026 09:10:25 +0100</pubDate>
+      <sparkle:version>3599</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.20 (Build 3599)</h2>
+<p>Variator 0.4.1.20: the white plate under a replaced hook hugs each line in Single and in Batch, and Batch Replace now draws each video&#x27;s own hook words on that plate instead of leaving the erased hook empty.</p>
+<h3>The white plate hugs each line.</h3>
+<p>When the old hook is erased, the white plate under your new hook follows each line with the same small margin, in Single and in Batch, so there are no wide empty white edges. The app checks the erase under that exact plate; if any old text would show beside it, the plate still covers the old text.</p>
+<h3>Batch Replace draws the hook on its plate.</h3>
+<p>When you copy a Replace preset with a plate or a chosen look to Batch, each video now gets its own hook words in that look, like in Single. Before, Batch erased the old hook and drew nothing. A group recipe that only keeps the hook still keeps it.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.20-3599/Variator-0.4.1.20-3599.zip" sparkle:version="3599" sparkle:shortVersionString="0.4.1.20" sparkle:edSignature="v7ngR0AqT2oyQcwxkNbf7554jz7wNFqsaGZKWk/JSxCyTVFBFCU/y37wtl+fpcR/7sxdtO4RR/MLcwta6mp2CQ==" length="1499489392" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.19 (3594)</title>
       <pubDate>Wed, 09 Dec 2026 13:25:27 +0100</pubDate>
       <sparkle:version>3594</sparkle:version>
@@ -1042,6 +1059,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +b2zadHWopmbsUlWnPTMieLx4fjEKs09/2eWw3xgwztT8aasyX6dozvoyCbvkzk+rBQX+E91KBxPtF1NW3XfBg==
-length: 105182
+edSignature: t4mKnZgBUJkPAcozAMYnYVGz61k5sQ9KHjKM9xvdk10H0PHCuw6ZvYo+DkQIJrsObDMxF2KuLWNOUVlxCiO8AA==
+length: 106908
 -->
