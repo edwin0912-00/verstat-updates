@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.20 (3597) QA</title>
+      <pubDate>Thu, 10 Dec 2026 03:44:48 +0100</pubDate>
+      <sparkle:version>3597</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.20 (Build 3597)</h2>
+<p>Variator 0.4.1.20: the white plate hugs each line of the new hook, and Batch Replace now draws the hook and its plate.</p>
+<h3>The white plate hugs each line.</h3>
+<p>When the old hook is erased, the white plate under your new hook follows each line with the same small margin, in Single and in Batch, so there are no wide empty white edges. The app checks the erase under that exact plate; if any old text would show beside it, the plate still covers the old text.</p>
+<h3>Batch Replace draws the hook on its plate.</h3>
+<p>When you copy a Replace preset with a plate to Batch, each video now gets its own hook words on the plate, like in Single. Before, Batch erased the old hook and drew nothing.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.20-3597/Variator-0.4.1.20-3597.zip" sparkle:version="3597" sparkle:shortVersionString="0.4.1.20" sparkle:edSignature="cMOcOzwME5DmAyyNE2ipbnRxg8FlBLjJn1LNWFmTKMoE9wvWyDeIU2ln5jA2iIR8OMIqNMBJcqwIJx01ZXXuAA==" length="1499487626" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.20 (3596) QA</title>
       <pubDate>Wed, 09 Dec 2026 19:33:01 +0100</pubDate>
       <sparkle:version>3596</sparkle:version>
@@ -1561,6 +1578,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: OpuWkyOg8TbDq850Fdng7RDE6u7P9pNo2IHUZjyFcPsEFHZgg0jdvy7VU7PJGbePYrV+UjPBQ0mShCrJSlnNBQ==
-length: 137586
+edSignature: veBxPCqSo8IQI6F3tZ/nxAeNeTTHoS1wFBNlTmJXvVvwCm2TBoBHeH6E9mV7BnQ4pLx/JppDYBDxQdch49seDQ==
+length: 139148
 -->
