@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.1.20 (3598) QA</title>
+      <pubDate>Thu, 10 Dec 2026 04:41:05 +0100</pubDate>
+      <sparkle:version>3598</sparkle:version>
+      <sparkle:shortVersionString>0.4.1.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.1.20 (Build 3598)</h2>
+<p>Variator 0.4.1.20: the white plate hugs each line of the new hook, and Batch Replace now draws the hook and its plate.</p>
+<h3>The white plate hugs each line.</h3>
+<p>When the old hook is erased, the white plate under your new hook follows each line with the same small margin, in Single and in Batch, so there are no wide empty white edges. The app checks the erase under that exact plate; if any old text would show beside it, the plate still covers the old text.</p>
+<h3>Batch Replace draws the hook on its plate.</h3>
+<p>When you copy a Replace preset with a plate or a chosen look to Batch, each video now gets its own hook words in that look, like in Single. Before, Batch erased the old hook and drew nothing. A group recipe that only keeps the hook still keeps it.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.1.20-3598/Variator-0.4.1.20-3598.zip" sparkle:version="3598" sparkle:shortVersionString="0.4.1.20" sparkle:edSignature="A2h1BwP8AKG3z0IkmuOHA9sm84fHuiZT30oPGf63+khoM7Wt4qZ70QpH14SP0Hiwy2JD51oTAkYniS3D7PdtBQ==" length="1499492032" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.20 (3597) QA</title>
       <pubDate>Thu, 10 Dec 2026 03:44:48 +0100</pubDate>
       <sparkle:version>3597</sparkle:version>
@@ -1578,6 +1595,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: veBxPCqSo8IQI6F3tZ/nxAeNeTTHoS1wFBNlTmJXvVvwCm2TBoBHeH6E9mV7BnQ4pLx/JppDYBDxQdch49seDQ==
-length: 139148
+edSignature: F6VjRsjwnEjZgFdsvkoKp0PmHhNSjdpF8M659aZ0HsHW+daHkVz5LxS82J3JAZahusr5X7kds1QLza+14wiMCw==
+length: 140783
 -->
