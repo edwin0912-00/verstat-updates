@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.2.1 (3601) QA</title>
+      <pubDate>Thu, 10 Dec 2026 18:30:49 +0100</pubDate>
+      <sparkle:version>3601</sparkle:version>
+      <sparkle:shortVersionString>0.4.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.2.1 (Build 3601)</h2>
+<p>Variator 0.4.2.1: editing the hook no longer crashes the app on a long edit, and Chinese or Japanese words that sit on one line of an old hook stay in the hook.</p>
+<h3>Hook edits no longer crash the app.</h3>
+<p>Changing the hook (words, look, banner) while the app saves or loads a job could stop the app with a crash. The hook change now takes much less memory, so the app keeps running.</p>
+<h3>Chinese and Japanese hook words stay together.</h3>
+<p>When an old hook has Chinese or Japanese words side by side on one line, the app now reads them as one hook line, so none of them is left out of the hook or the erase.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.2.1-3601/Variator-0.4.2.1-3601.zip" sparkle:version="3601" sparkle:shortVersionString="0.4.2.1" sparkle:edSignature="GuXXmaUv/05ue60wqKavFclqoDu9GYsEamP7uiTyNBSut7IO+J8ctr+iu8XYPJaXOa3uNzHgVLxgEE+Ry8uvAw==" length="1499511876" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.2.0 (3600) QA</title>
       <pubDate>Thu, 10 Dec 2026 11:38:38 +0100</pubDate>
       <sparkle:version>3600</sparkle:version>
@@ -1631,6 +1648,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: OHZGzOjgjfnqhzAVuJASnoonAcAKf1zA/CfAXv804qdpfT1OGxMz9miMue/3d91P3+/LWPGC3aOJFZJt5dueDg==
-length: 144372
+edSignature: zaL8OTZyKzDr/BoNUDisA0NTC9uTAEkPEWYy5WdpDwQzu0yEBFOMmjCtZ1Ga8u81YmFshJO9G9lJyo9fRrbEBQ==
+length: 145850
 -->
