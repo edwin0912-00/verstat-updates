@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.2.0 (3600) QA</title>
+      <pubDate>Thu, 10 Dec 2026 11:38:38 +0100</pubDate>
+      <sparkle:version>3600</sparkle:version>
+      <sparkle:shortVersionString>0.4.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.2.0 (Build 3600)</h2>
+<p>Variator 0.4.2.0: everything in public 0.4.1.20 is in 0.4.2 too: the white plate hugs each line of the new hook, and Batch Replace draws each video&#x27;s own hook words on its plate; errors and Create refusals say what to do.</p>
+<h3>The white plate hugs each line.</h3>
+<p>When the old hook is erased, the white plate under your new hook follows each line with the same small margin, in Single and in Batch, so there are no wide empty white edges. The app checks the erase under that exact plate; if any old text would show beside it, the plate still covers the old text.</p>
+<h3>Batch Replace draws the hook on its plate.</h3>
+<p>When you copy a Replace preset with a plate or a chosen look to Batch, each video now gets its own hook words in that look, like in Single. Before, Batch erased the old hook and drew nothing. A group recipe that only keeps the hook still keeps it.</p>
+<h3>Errors and Create refusals say what to do.</h3>
+<p>When a step cannot run, the message names what went wrong and the one action that helps, and Create says why it refuses instead of stopping without a reason.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.2.0-3600/Variator-0.4.2.0-3600.zip" sparkle:version="3600" sparkle:shortVersionString="0.4.2.0" sparkle:edSignature="pmelm//YVi7P2Auio1ssFZ0KJHf4/dtHbwZHJB0sH4MoNVb7h+OdtAVcCPJIyjUOCGK2R3MqpLU95Rn8u4OzBQ==" length="1499564598" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.1.20 (3599) QA</title>
       <pubDate>Thu, 10 Dec 2026 06:46:06 +0100</pubDate>
       <sparkle:version>3599</sparkle:version>
@@ -1612,6 +1631,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: HSqSiJXsEWzK0sBGXotRpsqv1EuuGdqqshmef5heYaxj4/ns9RzLuz0JzfY61Feb2s+/Pykdh15X+XyGxWcCBw==
-length: 142418
+edSignature: OHZGzOjgjfnqhzAVuJASnoonAcAKf1zA/CfAXv804qdpfT1OGxMz9miMue/3d91P3+/LWPGC3aOJFZJt5dueDg==
+length: 144372
 -->
