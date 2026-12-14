@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.2.2 (3602) QA</title>
+      <pubDate>Mon, 14 Dec 2026 14:49:33 +0100</pubDate>
+      <sparkle:version>3602</sparkle:version>
+      <sparkle:shortVersionString>0.4.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.2.2 (Build 3602)</h2>
+<p>Variator 0.4.2.2: the hook keeps its words and look when you switch videos, Create says what to do when the video file moved, and Batch keeps the emoji at the end of the hook.</p>
+<h3>Your hook edits stay with the video.</h3>
+<p>When you change the hook words or look and then switch to another video or reopen the project from Recent Projects, your hook comes back as you left it. Importing the same video again starts it fresh.</p>
+<h3>A moved video file tells you how to fix it.</h3>
+<p>If the video file was moved or its drive was unplugged, Create now says to import it again, and no red error banner appears. Importing the file again lets you create right away.</p>
+<h3>Batch keeps the emoji at the end of the hook.</h3>
+<p>When a hook line ends with an emoji, Batch now keeps that emoji in the new words, the same way a single video does, instead of showing stray letters.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.2.2-3602/Variator-0.4.2.2-3602.zip" sparkle:version="3602" sparkle:shortVersionString="0.4.2.2" sparkle:edSignature="oIGb0IcATu9L/XFiGv/rqoRycXqM+/p8/FglxGyBKC1F2SON0OtVMSj/6vUjQTIKLbWsmQi7oe25s3nwafW/CA==" length="1499546949" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.2.1 (3601) QA</title>
       <pubDate>Thu, 10 Dec 2026 18:30:49 +0100</pubDate>
       <sparkle:version>3601</sparkle:version>
@@ -1648,6 +1667,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: zaL8OTZyKzDr/BoNUDisA0NTC9uTAEkPEWYy5WdpDwQzu0yEBFOMmjCtZ1Ga8u81YmFshJO9G9lJyo9fRrbEBQ==
-length: 145850
+edSignature: Q2VZQVugsT5dS8PLOUfjLeIPfWcGqhEKMfM1hU0gbE8/nmf0LXgGErN93OIxdfx111niPpcApjwqg3jJFhCrAQ==
+length: 147586
 -->
