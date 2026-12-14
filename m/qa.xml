@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.2.3 (3603) QA</title>
+      <pubDate>Mon, 14 Dec 2026 20:10:58 +0100</pubDate>
+      <sparkle:version>3603</sparkle:version>
+      <sparkle:shortVersionString>0.4.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.2.3 (Build 3603)</h2>
+<p>Variator 0.4.2.3: importing a video always starts a fresh project, also from Finder, and your other projects stay as you left them.</p>
+<h3>Importing a video always starts fresh.</h3>
+<p>Import, drag and drop, and Open With from Finder now all start a fresh project for the video, even when you worked on the same video before. Recent Projects and Batch rows still open your saved work.</p>
+<h3>Switching projects keeps the right one.</h3>
+<p>If you open another video while a project is still loading, the project you were working on keeps its own edits and nothing is saved into the wrong project.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.2.3-3603/Variator-0.4.2.3-3603.zip" sparkle:version="3603" sparkle:shortVersionString="0.4.2.3" sparkle:edSignature="AN819NPNN73fh+CKD5BzpyrnPRU3IqiPoNg6mFWJX1rQ7Qa4Up0OZ3p3cqKfpb/uWHLu3BGmlhm6wXWf8cgQCA==" length="1499550195" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.2.2 (3602) QA</title>
       <pubDate>Mon, 14 Dec 2026 14:49:33 +0100</pubDate>
       <sparkle:version>3602</sparkle:version>
@@ -1667,6 +1684,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Q2VZQVugsT5dS8PLOUfjLeIPfWcGqhEKMfM1hU0gbE8/nmf0LXgGErN93OIxdfx111niPpcApjwqg3jJFhCrAQ==
-length: 147586
+edSignature: uWzHUHG/gLkShyscODBvRJ3M1Z1OCzKYNHhGMr4K6QNuEnTOPu5ui/DLwIevj9BA/pUx6EbLpOUZ6JokTJIlCA==
+length: 149042
 -->
