@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.2.4 (3604) QA</title>
+      <pubDate>Tue, 15 Dec 2026 11:40:08 +0100</pubDate>
+      <sparkle:version>3604</sparkle:version>
+      <sparkle:shortVersionString>0.4.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.2.4 (Build 3604)</h2>
+<p>Variator 0.4.2.4: localized hooks keep every line and no stray bracket appears before an emoji.</p>
+<h3>Hooks keep every line.</h3>
+<p>When a burned-in hook is read in several overlapping parts, Batch Replace and translation now treat it as one hook, so no line is lost or left behind on the video.</p>
+<h3>No stray bracket before an emoji.</h3>
+<p>A lone opening bracket that the text reader saw at the edge of an emoji is no longer copied into the hook. Real words and punctuation stay as they are.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.2.4-3604/Variator-0.4.2.4-3604.zip" sparkle:version="3604" sparkle:shortVersionString="0.4.2.4" sparkle:edSignature="NqC7DU7lvFYz+bty8AlX43V+v1jzV34mLV8ND0LTX0VyI6O78gEtfdV0dwUEonGqGsyWfQpW3mcLEVtwwTFUBw==" length="1499545280" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.2.3 (3603) QA</title>
       <pubDate>Mon, 14 Dec 2026 20:10:58 +0100</pubDate>
       <sparkle:version>3603</sparkle:version>
@@ -1684,6 +1701,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: uWzHUHG/gLkShyscODBvRJ3M1Z1OCzKYNHhGMr4K6QNuEnTOPu5ui/DLwIevj9BA/pUx6EbLpOUZ6JokTJIlCA==
-length: 149042
+edSignature: x8sByPrv1X5cabhI2oPKkgN/N48HPlGOb8OqqYIc6KnB9JWMWvDWAXUV7fjXVX+LMvm4BfLWyG0uR3zkbU/wDA==
+length: 150399
 -->
