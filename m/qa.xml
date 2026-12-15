@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.2.6 (3606) QA</title>
+      <pubDate>Tue, 15 Dec 2026 15:35:08 +0100</pubDate>
+      <sparkle:version>3606</sparkle:version>
+      <sparkle:shortVersionString>0.4.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.2.6 (Build 3606)</h2>
+<p>Variator 0.4.2.6: saved projects keep the hook&#x27;s layer position and element timing.</p>
+<h3>Saved projects keep their layer order.</h3>
+<p>The hook&#x27;s place among collage cards and stickers is now kept in one place, so a project or Batch job saved by an older version opens with the hook at the same layer.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.2.6-3606/Variator-0.4.2.6-3606.zip" sparkle:version="3606" sparkle:shortVersionString="0.4.2.6" sparkle:edSignature="rEKmUedVV9gKiXblXlzjibUvMWzpFKTx/6lFF8j0hsQSbiLIz0J3djxYEbbrTLlQWtVfDgLGKMrMTkr9gNN3Dg==" length="1499573567" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.2.5 (3605) QA</title>
       <pubDate>Tue, 15 Dec 2026 13:52:43 +0100</pubDate>
       <sparkle:version>3605</sparkle:version>
@@ -1716,6 +1731,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: vedvV6tfl0qfcfesTVHn7yNrXruJgFSTwvNNdsBZ00s6FIZ7XYQHqaApW2G0tvwUmkcQPKwckTbp+QC23HZfAw==
-length: 151556
+edSignature: S967E2Vh9SxyiLybNHTRB5G8dgfM++ERAHvjsRzyKBUx4ZwDGijZqs33VwP+LLjBAFPCNl6D73zCsanNuuauCA==
+length: 152728
 -->
