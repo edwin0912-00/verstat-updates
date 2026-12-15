@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.2.5 (3605) QA</title>
+      <pubDate>Tue, 15 Dec 2026 13:52:43 +0100</pubDate>
+      <sparkle:version>3605</sparkle:version>
+      <sparkle:shortVersionString>0.4.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.2.5 (Build 3605)</h2>
+<p>Variator 0.4.2.5: Batch keeps the last line of a burned-in hook.</p>
+<h3>Batch keeps the last hook line.</h3>
+<p>When the text reader loses the bottom line of a burned-in hook a little before the hook ends, Batch Replace and Remove still treat all lines as one hook, so the new hook keeps every line.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.2.5-3605/Variator-0.4.2.5-3605.zip" sparkle:version="3605" sparkle:shortVersionString="0.4.2.5" sparkle:edSignature="8YoBKU107dL0f3rwf7EkrPPqYQspY4QHHaRioPi3Kq7A0HIpKxnWVVNWkxZtMwNWSaVssyn+UVWZfzNhgvruBA==" length="1499578897" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.2.4 (3604) QA</title>
       <pubDate>Tue, 15 Dec 2026 11:40:08 +0100</pubDate>
       <sparkle:version>3604</sparkle:version>
@@ -1701,6 +1716,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: x8sByPrv1X5cabhI2oPKkgN/N48HPlGOb8OqqYIc6KnB9JWMWvDWAXUV7fjXVX+LMvm4BfLWyG0uR3zkbU/wDA==
-length: 150399
+edSignature: vedvV6tfl0qfcfesTVHn7yNrXruJgFSTwvNNdsBZ00s6FIZ7XYQHqaApW2G0tvwUmkcQPKwckTbp+QC23HZfAw==
+length: 151556
 -->
