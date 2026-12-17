@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.2.7 (3607) QA</title>
+      <pubDate>Thu, 17 Dec 2026 18:58:58 +0100</pubDate>
+      <sparkle:version>3607</sparkle:version>
+      <sparkle:shortVersionString>0.4.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.2.7 (Build 3607)</h2>
+<p>Variator 0.4.2.7: Batch keeps the original video exactly, and layers keep one order everywhere.</p>
+<h3>Batch saves the original video as an exact copy.</h3>
+<p>When a Batch job saves the original video, the file is copied as it is instead of being encoded again.</p>
+<h3>Layers stack the same way in preview and export.</h3>
+<p>The order of the hook, collage cards and stickers now comes from one place, so the saved video shows them in the order you saw.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.2.7-3607/Variator-0.4.2.7-3607.zip" sparkle:version="3607" sparkle:shortVersionString="0.4.2.7" sparkle:edSignature="Q/hJYM1/mOqsKbEO+5n712WNI6w5wN05pVCjUvqGIWi2xg3tRJD5NIYfgUPA2pSDQFLHkCR1sanqMlRN/KAkCQ==" length="1499725858" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.2.6 (3606) QA</title>
       <pubDate>Tue, 15 Dec 2026 15:35:08 +0100</pubDate>
       <sparkle:version>3606</sparkle:version>
@@ -1731,6 +1748,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: S967E2Vh9SxyiLybNHTRB5G8dgfM++ERAHvjsRzyKBUx4ZwDGijZqs33VwP+LLjBAFPCNl6D73zCsanNuuauCA==
-length: 152728
+edSignature: 5uGe0GotqDgTQNrvLw8AjR7RAPLQnw1BhiAmjXLJWnCbptKn87pR/i4obP5uZSKRPdxjmwdUBV9K4yGC3duxCw==
+length: 154041
 -->
