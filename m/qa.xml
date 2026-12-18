@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.2.8 (3608) QA</title>
+      <pubDate>Fri, 18 Dec 2026 17:54:25 +0100</pubDate>
+      <sparkle:version>3608</sparkle:version>
+      <sparkle:shortVersionString>0.4.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[
+<h2>What's New in Variator 0.4.2.8 (Build 3608)</h2>
+<p>Variator 0.4.2.8: an edited timeline with an intro or outro clip can now be saved.</p>
+<h3>A video with an added intro or outro clip can be saved.</h3>
+<p>Drop a video before or after your clip on the timeline under the player. Create now renders the whole edit with the sound on the same clock, instead of refusing it.</p>
+<h3>Layers on the timeline can be hidden, locked and reordered.</h3>
+<p>Each layer row has an eye and a lock, and you can drag a layer to another row. Undo brings back the previous order.</p>
+<h3>A Finder alias of the open video counts as the same video.</h3>
+<p>If you drop an alias of the video that is already open, Variator treats it as that video, so the same timeline rules apply.</p>
+      ]]></description>
+      <enclosure url="https://github.com/edwin0912-00/verstat-updates/releases/download/v0.4.2.8-3608/Variator-0.4.2.8-3608.zip" sparkle:version="3608" sparkle:shortVersionString="0.4.2.8" sparkle:edSignature="y/ye1OzCSYdVLvh4FwqtFuqVKq7t303aLU7mS9YYu5e1c3xCahvtyztX5eqzQgG8uikQSanWcSEq2/EwClK2Cg==" length="1500068427" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.2.7 (3607) QA</title>
       <pubDate>Thu, 17 Dec 2026 18:58:58 +0100</pubDate>
       <sparkle:version>3607</sparkle:version>
@@ -1748,6 +1767,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 5uGe0GotqDgTQNrvLw8AjR7RAPLQnw1BhiAmjXLJWnCbptKn87pR/i4obP5uZSKRPdxjmwdUBV9K4yGC3duxCw==
-length: 154041
+edSignature: NlGtRl3iXhmbDzMfrtLXEpxDX1pTf2umo6pCw32hjAEhrh3umRqBFqbwg1I+crEcUokrWDAlV2jr4xy9R9fyCw==
+length: 155608
 -->
